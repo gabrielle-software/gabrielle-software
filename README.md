@@ -15,6 +15,7 @@ Meu objetivo é conquistar uma oportunidade de estágio em Engenharia de Softwar
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
@@ -24,6 +25,15 @@ Meu objetivo é conquistar uma oportunidade de estágio em Engenharia de Softwar
 </p>
 
 **Também pratico:** lógica de programação, manipulação de arquivos com `pathlib`, persistência de dados, consultas SQL, tratamento de valores monetários com `Decimal`, testes com `unittest` e integração contínua com GitHub Actions.
+
+## 📊 Atividade no GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gabrielle-software&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=transparent" alt="Estatísticas públicas do GitHub de Gabrielle">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielle-software&layout=compact&hide_border=true&theme=transparent" alt="Linguagens mais presentes nos repositórios públicos de Gabrielle">
+</p>
+
+<sub>Os cartões são gerados automaticamente e refletem a atividade e os repositórios públicos disponíveis no GitHub. A distribuição de linguagens não representa, por si só, nível de domínio.</sub>
 
 ## 🚀 Projetos
 
