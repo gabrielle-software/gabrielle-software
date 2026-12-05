@@ -10,6 +10,15 @@ Sou estudante de Engenharia de Software e estou desenvolvendo conhecimentos em t
 
 Busco uma oportunidade de estágio em Tecnologia da Informação para aplicar meus conhecimentos, desenvolver novas habilidades e contribuir com atividades relacionadas a suporte, sistemas, operações de TI ou desenvolvimento de software.
 
+## ⚡ Acesso rápido aos projetos
+
+| Projeto | Tecnologias | Acesso |
+|---|---|---|
+| [Sistema de Controle Financeiro](https://github.com/gabrielle-software/sistema-controle-financeiro) | Python, SQLite, SQL | [Código-fonte](https://github.com/gabrielle-software/sistema-controle-financeiro) |
+| [Gerenciador de Tarefas](https://github.com/gabrielle-software/gerenciador-de-tarefas) | Python, JSON | [Código-fonte](https://github.com/gabrielle-software/gerenciador-de-tarefas) · [Prévia do menu](https://raw.githubusercontent.com/gabrielle-software/gerenciador-de-tarefas/main/captura_gerenciador_tarefas.png) |
+| [Sistema de Gerenciamento de Clientes](https://github.com/gabrielle-software/meu-primeiro-projeto) | Python, JSON | [Código-fonte](https://github.com/gabrielle-software/meu-primeiro-projeto) |
+| [StudyFlow — Organização de Estudos](https://github.com/gabrielle-software/painel-organizacao-estudos) | HTML, CSS, JavaScript | [Código-fonte](https://github.com/gabrielle-software/painel-organizacao-estudos) · [Prévia da interface](https://raw.githubusercontent.com/gabrielle-software/painel-organizacao-estudos/main/studyflow-demonstracao.png) |
+
 ## 💻 Tecnologias e ferramentas
 
 <p align="left">
