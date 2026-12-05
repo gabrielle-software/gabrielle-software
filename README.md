@@ -4,7 +4,7 @@
 
 # Olá, eu sou Gabrielle Sousa! 👋
 
-🎓 **Estudante do 3º semestre de Engenharia de Software | Em busca de estágio em Tecnologia da Informação**
+🎓 **Estudante de Engenharia de Software**
 
 Sou estudante de Engenharia de Software e estou desenvolvendo conhecimentos em tecnologia por meio de projetos práticos e estudos contínuos. Tenho experiência profissional anterior nas áreas administrativa, atendimento ao cliente e operações financeiras, com utilização de Excel, CRM, sistemas internos e plataformas de suporte.
 
@@ -95,7 +95,7 @@ Busco uma oportunidade de **estágio em Tecnologia da Informação**, com intere
 
 # Hello, I'm Gabrielle Sousa! 👋
 
-🎓 **Third-semester Software Engineering student | Seeking an IT internship**
+🎓 **Software Engineering student**
 
 I am a Software Engineering student developing my technical knowledge through practical projects and continuous learning. My previous professional experience includes administrative routines, customer service, and financial operations, using Excel, CRM tools, internal systems, and support platforms.
 
